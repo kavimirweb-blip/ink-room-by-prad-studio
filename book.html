@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a sitting | INK ROOM by PRAD</title>
+<meta name="description" content="Tell INK ROOM by PRAD your idea, placement and day, then send it on WhatsApp.">
+<meta name="theme-color" content="#0b0b0b">
+<script>document.documentElement.className="js"</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="book">
+<main>
+<section class="top"><span class="k">Booking</span><h1>Book a <em>sitting</em></h1><p>Fill what you know. It opens as a WhatsApp message you can read before sending, and the studio confirms your time.</p></section>
+<section class="book">
+  <form id="form">
+    <fieldset id="loc" hidden><legend>Which studio?</legend><div class="chips"></div></fieldset>
+    <fieldset><legend>What would you like?</legend><div class="chips"><label><input type="radio" name="style" value="Minimalist"><span>Minimalist</span></label><label><input type="radio" name="style" value="Fine line"><span>Fine line</span></label><label><input type="radio" name="style" value="Lettering"><span>Lettering</span></label><label><input type="radio" name="style" value="Spiritual"><span>Spiritual</span></label><label><input type="radio" name="style" value="Black & grey"><span>Black & grey</span></label><label><input type="radio" name="style" value="Colour"><span>Colour</span></label><label><input type="radio" name="style" value="Portrait"><span>Portrait</span></label><label><input type="radio" name="style" value="Cover-up"><span>Cover-up</span></label><label><input type="radio" name="style" value="Temporary tattoo"><span>Temporary tattoo</span></label><label><input type="radio" name="style" value="Piercing"><span>Piercing</span></label><label><input type="radio" name="style" value="Nail art"><span>Nail art</span></label><label><input type="radio" name="style" value="Not sure yet"><span>Not sure yet</span></label></div></fieldset>
+    <fieldset><legend>Studio or home?</legend><div class="chips"><label><input type="radio" name="where" value="At the studio" checked><span>At the studio</span></label><label><input type="radio" name="where" value="Home service"><span>Home service</span></label></div></fieldset>
+    <fieldset><legend>Where on you?</legend><div class="chips"><label><input type="radio" name="place" value="Forearm"><span>Forearm</span></label><label><input type="radio" name="place" value="Upper arm"><span>Upper arm</span></label><label><input type="radio" name="place" value="Wrist"><span>Wrist</span></label><label><input type="radio" name="place" value="Shoulder or collarbone"><span>Shoulder or collarbone</span></label><label><input type="radio" name="place" value="Chest"><span>Chest</span></label><label><input type="radio" name="place" value="Back"><span>Back</span></label><label><input type="radio" name="place" value="Ribs"><span>Ribs</span></label><label><input type="radio" name="place" value="Leg or ankle"><span>Leg or ankle</span></label><label><input type="radio" name="place" value="Other"><span>Other</span></label></div></fieldset>
+    <fieldset><legend>Roughly how big?</legend><div class="chips"><label><input type="radio" name="size" value="Coin sized"><span>Coin sized</span></label><label><input type="radio" name="size" value="Palm sized"><span>Palm sized</span></label><label><input type="radio" name="size" value="Half forearm"><span>Half forearm</span></label><label><input type="radio" name="size" value="Larger"><span>Larger</span></label></div></fieldset>
+    <fieldset><legend>Your idea</legend><textarea class="field" name="idea" maxlength="400" aria-label="Your idea" placeholder="The words, the symbol, the story. You can send reference photos in the chat."></textarea></fieldset>
+    <fieldset><legend>When, and who?</legend>
+      <div class="two"><label><span>Preferred day</span><input class="field" type="date" name="date"></label><label><span>Time of day</span><select class="field" name="time"><option value="">Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label></div>
+      <div style="margin-top:14px"><input class="field" name="name" autocomplete="name" placeholder="Your name" aria-label="Your name"></div>
+    </fieldset>
+  </form>
+  <aside class="slip" aria-live="polite"><h2>Your note</h2><img id="slipImg" alt="" hidden><dl id="slip"></dl><a class="btn red" id="send" target="_blank" rel="noopener">Send on WhatsApp</a><p>Nothing is stored on this site.</p></aside>
+</section>
+</main>
+<script src="assets/data.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

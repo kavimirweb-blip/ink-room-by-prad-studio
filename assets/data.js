@@ -6,8 +6,8 @@ window.STUDIO = {
   since: 2016,
   hours: "Mon to Sun, 11:00 AM to 9:30 PM",
   rating: "4.8", reviews: 176,            /* Google listing, checked 29 Dec 2026 */
-  email: "mickeyinktattooo@gmail.com",     /* from the studio's draft site: confirm */
-  instagram: "mickeyinktattoo96",          /* from the studio's draft site: confirm */
+  email: "inkroombyprad@gmail.com",
+  instagram: "inkroom_byprad",
   reviewsUrl: "https://www.google.com/maps/search/?api=1&query=INK+ROOM+by+PRAD+Sarojini+Nagar",
   locations: [
     { id: "sarojini", area: "Sarojini Nagar", city: "New Delhi", photo: "studio02",
@@ -100,6 +100,10 @@ sp11|The end is the beginning|Upper arm|spiritual
 sp12|ॐ with a line of Sanskrit|Upper arm|spiritual
 sp13|महादेव|Forearm|spiritual
 `.trim().split("\n").map(r=>{const [n,title,place,tag]=r.split("|");return {n,title,place,tags:[tag]}});
+/* the studio asked for the strongest photos first; softer ones sit at the end */
+{const first="bg15 sp01 bg16 mi03 bg06 po02 co01 mi09 sp05 bg09 le12 sp06 bg08 fl01 mi15 co06 bg02 sp11 po03 bg24 mi17 le15 bg17 co03 sp07".split(" "), last="sp08 mi01 mi06 le10 le13 le02 le18".split(" ");
+ const rank=w=>first.includes(w.n)?first.indexOf(w.n):last.includes(w.n)?900:500;
+ window.WORK.sort((a,b)=>rank(a)-rank(b));}
 window.STYLES = [
   ["mini","Minimalist","Small, clean pieces that say one thing.","mi03"],
   ["fine","Fine line","Delicate single lines with a clean finish.","fl01"],

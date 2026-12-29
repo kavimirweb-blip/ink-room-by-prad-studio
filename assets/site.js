@@ -3,7 +3,7 @@ const S=window.STUDIO, W=window.WORK, $=(s,r=document)=>r.querySelector(s), $$=(
 const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const page=document.body.dataset.page;
 const wa=t=>`https://wa.me/${S.whatsapp}?text=${encodeURIComponent(t)}`;
-const hello=wa("Hi INK ROOM! I would like to ask about a tattoo.");
+const hello=wa("Hi Ink Room by PRAD! I would like to ask about a tattoo.");
 const img=(n,small)=>`assets/img/${n}${small?"-s":""}.webp`;
 const byN=n=>W.find(w=>w.n===n);
 
@@ -12,10 +12,9 @@ const ICON={
  wa:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.300-2.900c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.900-.9 2.100s.9 2.400 1 2.600c.1.2 1.800 2.800 4.400 3.900 1.600.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.2z"/></svg>',
  tel:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.3.2 2.500.6 3.600.1.300 0 .700-.2 1z"/></svg>'
 };
-const MARK='<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><circle cx="20" cy="20" r="11"/><path d="M20 2v7M20 31v7M2 20h7M31 20h7M7.300 7.300l5 5M27.700 27.700l5 5M7.300 32.700l5-5M27.700 12.300l5-5"/><circle cx="20" cy="20" r="3.500"/></svg>';
 const links=[["index.html","Home"],["work.html","Tattoo work"],["studio.html","The studio"],["index.html#reels","Videos"],["index.html#services","Services"],["index.html#visit","Locate us"],["index.html#faq","FAQs"],["studio.html#aftercare","Aftercare"]];
 const head=document.createElement("header");
-head.innerHTML=`<a class="logo" href="index.html">${MARK}<span>Ink Room<small>by Prad</small></span></a>
+head.innerHTML=`<a class="logo" href="index.html"><img src="assets/logo.png" alt="" width="52" height="52"><span>Ink Room<small>by Prad</small></span></a>
 <div class="tools"><a class="btn locate" href="index.html#visit">Locate Us</a>
 <a class="round wa" href="${hello}" target="_blank" rel="noopener" aria-label="WhatsApp the studio">${ICON.wa}</a>
 <a class="round" href="tel:+${S.whatsapp}" aria-label="Call the studio">${ICON.tel}</a>
@@ -31,7 +30,7 @@ addEventListener("keydown",e=>{if(e.key==="Escape")menu(false)});
 const styleLinks=window.STYLES.map(([id,n])=>`<li><a href="work.html?style=${id}">${n} tattoos</a></li>`).join("");
 const foot=document.createElement("footer");
 foot.innerHTML=`<div class="foot">
-<div><a class="logo" href="index.html">${MARK}<span>Ink Room<small>by Prad</small></span></a>
+<div><a class="badge-logo" href="index.html"><img src="assets/logo.png" alt="Ink Room by PRAD: tattoo, nails, piercing, temporary tattoo" width="168" height="168" loading="lazy"></a>
 <p>Ink Room by PRAD is a tattoo, piercing and nail art studio in Sarojini Nagar, New Delhi.</p>
 <div class="contact"><a href="tel:+${S.whatsapp}">${ICON.tel}${S.phoneShown}</a><a href="${hello}" target="_blank" rel="noopener">${ICON.wa}WhatsApp us</a><a href="mailto:${S.email}">${S.email}</a><a href="https://instagram.com/${S.instagram}" target="_blank" rel="noopener">Instagram @${S.instagram}</a></div><p>${S.hours}</p>
 <p>${S.locations.map(l=>l.lines.join(", ")).join("<br>")}</p></div>
@@ -70,7 +69,7 @@ function show(){
  const w=list[at];
  $(".lb img",dlg).src=img(w.n); $(".lb img",dlg).alt=w.title;
  $(".lb h3",dlg).textContent=w.title; $(".lb .pl",dlg).textContent=w.place;
- $(".lb .nt",dlg).textContent=w.note||"Done at INK ROOM. Your piece is drawn for you, so size and detail can change.";
+ $(".lb .nt",dlg).textContent=w.note||"Done at Ink Room by PRAD. Your piece is drawn for you, so size and detail can change.";
  $(".lb .go",dlg).href=`book.html?ref=${w.n}`;
 }
 function open(n,from){
@@ -152,7 +151,7 @@ if(form){
   const date=g("date")?new Date(g("date")+"T12:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}):"";
   return [["Studio",loc],["Visit",g("where")],["Style",g("style")],["Placement",g("place")],["Size",g("size")],["Idea",g("idea")],["Like",ref?ref.title:""],["Day",date],["Time",g("time")],["Name",g("name")]]};
  const paint=()=>{$("#slip").innerHTML=read().map(([k,v])=>(k==="Like"&&!v)?"":`<dt>${k}</dt><dd>${v?v.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])):"—"}</dd>`).join("");
-  $("#send").href=wa("Hi INK ROOM! I would like to book a tattoo.\n"+read().filter(x=>x[1]).map(([k,v])=>`${k}: ${v}`).join("\n"))};
+  $("#send").href=wa("Hi Ink Room by PRAD! I would like to book a tattoo.\n"+read().filter(x=>x[1]).map(([k,v])=>`${k}: ${v}`).join("\n"))};
  form.addEventListener("input",paint); form.addEventListener("submit",e=>e.preventDefault()); paint();
 }
 

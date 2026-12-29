@@ -298,3 +298,25 @@ footer{border-top:1px solid var(--line);padding:56px var(--pad) 40px;background:
 .gallery img{width:100%;margin-bottom:14px;border-radius:6px;break-inside:avoid}
 @media(max-width:1000px){.reels figure{width:calc((100% - 14px)/2)}.services{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.stats{grid-template-columns:1fr 1fr;margin:0 8px 8px}.reels figure{width:68%}.services{grid-template-columns:1fr}.services li{padding:22px}}
+
+/* v6: studio logo, WhatsApp button on phones */
+.logo{gap:10px}
+.logo img{width:52px;height:52px;flex:none}
+.badge-logo{display:block;width:168px}
+.badge-logo img{width:100%;height:auto}
+@media(max-width:760px){
+ .logo{gap:7px}.logo img{width:42px;height:42px}
+ .float{display:grid;bottom:74px;right:14px;width:52px;height:52px}
+}
+@media(max-width:480px){.logo small{display:block;letter-spacing:.14em;font-size:.6rem}}
+@media(max-width:400px){.tools{gap:6px}.tools .locate{padding:5px 9px;font-size:.72rem}.logo{font-size:.8rem}}
+
+/* healing block has no photo; step number sits beside its title */
+.care.plain{min-height:0;justify-content:center;text-align:center;background:var(--panel);padding:clamp(20px,4vw,56px) 14px}
+.care.plain .panel{width:min(720px,100%);background:none;border:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+.care.plain .cta{justify-content:center}
+.steps li{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-content:start;align-items:center}
+.steps li:before{grid-column:1;grid-row:1}
+.steps li h3{grid-column:2;grid-row:1;margin:0}
+.steps li p{grid-column:1/-1;margin-top:8px}
+.steps li video{grid-column:1/-1}

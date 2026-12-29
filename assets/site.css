@@ -320,3 +320,21 @@ footer{border-top:1px solid var(--line);padding:56px var(--pad) 40px;background:
 .steps li h3{grid-column:2;grid-row:1;margin:0}
 .steps li p{grid-column:1/-1;margin-top:8px}
 .steps li video{grid-column:1/-1}
+
+/* v7: cut-out logo mark, footer icons, simple phone header */
+.logo img{width:64px;height:44px;object-fit:contain}
+.social{display:flex;gap:12px;margin:14px 0}
+.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line)}
+.social a.wa{background:var(--wa);border-color:var(--wa);color:#04210f}
+.social svg.ic{width:21px;height:21px}
+@media(max-width:760px){
+ .logo img{width:62px;height:44px}
+ .logo span{position:absolute;left:50%;top:50%;translate:-50% -50%;text-align:center;font-size:1.05rem}
+ .logo small{display:block;font-size:.62rem;letter-spacing:.26em}
+ .tools .locate,.tools a.round{display:none}
+ .round.burger{width:40px;height:40px}
+}
+/* rows read left to right, so the best pieces really come first */
+.grid{columns:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px 18px;align-items:start}
+.grid .tile{margin:0}.grid .tile .ph{aspect-ratio:3/4}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr;gap:18px 12px}.mbar a{white-space:nowrap;padding:12px 8px}}

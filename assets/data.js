@@ -8,6 +8,7 @@ window.STUDIO = {
   rating: "4.8", reviews: 176,            /* Google listing, checked 29 Dec 2026 */
   email: "inkroombyprad@gmail.com",
   instagram: "inkroom_byprad",
+  youtube: "https://www.youtube.com/@mickeyinktattoo96",   /* link from their Instagram bio */
   reviewsUrl: "https://www.google.com/maps/search/?api=1&query=INK+ROOM+by+PRAD+Sarojini+Nagar",
   locations: [
     { id: "sarojini", area: "Sarojini Nagar", city: "New Delhi", photo: "studio02",
@@ -65,7 +66,6 @@ le16|Matching lines for two|Forearm|lettering
 le17|Everything happens for a reason|Forearm|lettering
 le18|Script along the shoulder|Shoulder|lettering
 fl01|Lotus and moon line|Shoulder|fine
-fl02|One line of script|Thigh|fine
 fl03|LXVIII|Chest|fine
 mi01|Lotus on the arm|Forearm|mini
 mi02|Heartbeat and heart|Forearm|mini
@@ -99,9 +99,32 @@ sp10|Sun with a mantra|Upper arm|spiritual
 sp11|The end is the beginning|Upper arm|spiritual
 sp12|ॐ with a line of Sanskrit|Upper arm|spiritual
 sp13|महादेव|Forearm|spiritual
+nw00|A line across the shoulders|Upper back|lettering
+nw01|A crown and a name|Forearm|colour
+nw02|Compass, clock and rose|Forearm|bg
+nw03|Skull with red eyes|Shoulder|colour
+nw04|Serpent over the shoulder|Chest|bg
+nw05|Ribbon and sparkles|Forearm|mini
+nw06|Two butterflies|Forearm|mini
+nw07|A couple in one line|Forearm|mini
+nw08|Spider on the hand|Hand|bg
+nw09|Hanuman with श्री राम|Forearm|spiritual
+nw10|Hanging blooms and butterfly|Forearm|colour
+nw11|Two koi, red and black|Wrists|colour
+nw12|Ganesha in red|Forearm|spiritual
+nw13|Cover-up: a name turned crown|Wrist|bg
+nw14|A single wing|Shoulder|mini
+nw15|Anchor and red rope|Forearm|colour
+nw16|Lion among flowers|Forearm|bg
+nw17|Vintage camera|Forearm|mini
+nw18|Paw, hand and treble clef|Forearm|mini
+nw19|Stag and lettering|Neck|bg
+nw25|Beginning, with a flower|Forearm|fine
+nw26|Mountains and arrow|Forearm|bg
+nw27|Dragon and blossoms|Forearm|bg
 `.trim().split("\n").map(r=>{const [n,title,place,tag]=r.split("|");return {n,title,place,tags:[tag]}});
 /* the studio asked for the strongest photos first; softer ones sit at the end */
-{const first="bg15 sp01 bg16 mi03 bg06 po02 co01 mi09 sp05 bg09 le12 sp06 bg08 fl01 mi15 co06 bg02 sp11 po03 bg24 mi17 le15 bg17 co03 sp07".split(" "), last="sp08 mi01 mi06 le10 le13 le02 le18".split(" ");
+{const first="bg15 nw27 nw16 sp01 nw08 nw15 bg16 mi03 bg06 po02 co01 mi09 sp05 bg09 le12 sp06 bg08 fl01 mi15 co06 bg02 sp11 po03 bg24 mi17 le15 bg17 co03 sp07".split(" "), last="sp08 mi01 mi06 le10 le13 le02 le18".split(" ");
  const rank=w=>first.includes(w.n)?first.indexOf(w.n):last.includes(w.n)?900:500;
  window.WORK.sort((a,b)=>rank(a)-rank(b));}
 window.STYLES = [

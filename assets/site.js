@@ -14,7 +14,7 @@ const ICON={
 };
 const links=[["index.html","Home"],["work.html","Tattoo work"],["studio.html","The studio"],["index.html#reels","Videos"],["index.html#services","Services"],["index.html#visit","Locate us"],["index.html#faq","FAQs"],["studio.html#aftercare","Aftercare"]];
 const head=document.createElement("header");
-head.innerHTML=`<a class="logo" href="index.html"><img src="assets/logo.png" alt="" width="52" height="52"><span>Ink Room<small>by Prad</small></span></a>
+head.innerHTML=`<a class="logo" href="index.html"><img src="assets/mark.png" alt="" width="64" height="44"><span>Ink Room<small>by Prad</small></span></a>
 <div class="tools"><a class="btn locate" href="index.html#visit">Locate Us</a>
 <a class="round wa" href="${hello}" target="_blank" rel="noopener" aria-label="WhatsApp the studio">${ICON.wa}</a>
 <a class="round" href="tel:+${S.whatsapp}" aria-label="Call the studio">${ICON.tel}</a>
@@ -32,20 +32,20 @@ const foot=document.createElement("footer");
 foot.innerHTML=`<div class="foot">
 <div><a class="badge-logo" href="index.html"><img src="assets/logo.png" alt="Ink Room by PRAD: tattoo, nails, piercing, temporary tattoo" width="168" height="168" loading="lazy"></a>
 <p>Ink Room by PRAD is a tattoo, piercing and nail art studio in Sarojini Nagar, New Delhi.</p>
-<div class="contact"><a href="tel:+${S.whatsapp}">${ICON.tel}${S.phoneShown}</a><a href="${hello}" target="_blank" rel="noopener">${ICON.wa}WhatsApp us</a><a href="mailto:${S.email}">${S.email}</a><a href="https://instagram.com/${S.instagram}" target="_blank" rel="noopener">Instagram @${S.instagram}</a></div><p>${S.hours}</p>
+<div class="contact"><a href="tel:+${S.whatsapp}">${ICON.tel}${S.phoneShown}</a></div><div class="social"><a class="wa" href="${hello}" target="_blank" rel="noopener" aria-label="WhatsApp">${ICON.wa}</a><a href="https://instagram.com/${S.instagram}" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.3 5.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a><a href="${S.youtube}" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4a2.500 2.500 0 0 0-1.800 1.800C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.2 3-5.200 3z"/></svg></a><a href="mailto:${S.email}" aria-label="Email"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm8 9L4 8v10h16V8l-8 5zm0-2 8-5H4l8 5z"/></svg></a></div><p>${S.hours}</p>
 <p>${S.locations.map(l=>l.lines.join(", ")).join("<br>")}</p></div>
 <div><h4>Tattoo Styles</h4><ul>${styleLinks}</ul></div>
 <div><h4>Services</h4><ul><li><a href="book.html">Custom tattoos</a></li><li><a href="book.html">Cover-ups</a></li><li><a href="book.html">Home service</a></li><li><a href="${hello}" target="_blank" rel="noopener">Piercing</a></li><li><a href="${hello}" target="_blank" rel="noopener">Nail art</a></li><li><a href="${hello}" target="_blank" rel="noopener">Temporary tattoos</a></li></ul></div>
 <div><h4>Important Links</h4><ul><li><a href="work.html">Portfolio</a></li><li><a href="studio.html">The studio</a></li><li><a href="studio.html#aftercare">Tattoo aftercare</a></li><li><a href="index.html#faq">FAQs</a></li><li><a href="book.html">Book an appointment</a></li></ul></div>
 </div><div class="copy">© ${new Date().getFullYear()} Ink Room by PRAD</div>`;
 document.body.append(foot);
-if(page!=="book") document.body.insertAdjacentHTML("beforeend",`<div class="mbar"><a class="btn" href="tel:+${S.whatsapp}">Call</a><a class="btn red" href="book.html">Book a sitting</a></div>
+if(page!=="book") document.body.insertAdjacentHTML("beforeend",`<div class="mbar"><a class="btn" href="tel:+${S.whatsapp}">Call</a><a class="btn red" href="book.html">Book appointment</a></div>
 <a class="float" href="${hello}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">${ICON.wa}</a>`);
 if(page==="index") document.body.insertAdjacentHTML("beforeend",`<div class="badges"><div><b>${S.rating}★</b>Google</div><div><b>${W.length}</b>pieces on show</div></div>`);
 
 /* "Book an appointment / call / WhatsApp" row. data-cta="Label|link" changes the button. */
 $$("[data-cta]").forEach(box=>{const [label,href]=(box.dataset.cta||"Book an Appointment|book.html").split("|");
- box.className="cta"; box.innerHTML=`<a class="btn solid" href="${href}">${label}</a><div class="calls"><a href="tel:+${S.whatsapp}">${ICON.tel}Book on Call</a><a class="wa" href="${hello}" target="_blank" rel="noopener">${ICON.wa}Book on WhatsApp</a></div>`});
+ box.className="cta"; box.innerHTML=`<a class="btn solid" href="${href}">${label}</a>`; if(box.hasAttribute("data-calls")) box.innerHTML+=`<div class="calls"><a href="tel:+${S.whatsapp}">${ICON.tel}Book on Call</a><a class="wa" href="${hello}" target="_blank" rel="noopener">${ICON.wa}Book on WhatsApp</a></div>`});
 
 /* the half mandala from the studio wall */
 function wall(el){

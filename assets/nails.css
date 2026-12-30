@@ -1,0 +1,55 @@
+/* Nails page: the light, girly side of the studio */
+body.nails{--ink:#fff8f6;--panel:#fff1f2;--card:#ffffff;--bone:#4a1f2d;--mute:#85616b;--line:rgba(74,31,45,.14);--rose:#c94b6d;--blush:#fbe3e8;--serif:"Cormorant Garamond",Georgia,serif;color-scheme:light}
+.nails header{background:rgba(255,248,246,.97)}
+.nails .logo img{filter:brightness(0) saturate(100%);opacity:.86}
+.nails .burger i,.nails .burger i:before,.nails .burger i:after{background:var(--bone)}
+.nails nav a[aria-current],.nails :focus-visible{color:var(--rose)}
+.nails .btn.red,.nails nav a.btn{background:var(--rose);border-color:var(--rose);color:#fff}
+.nails .mbar a{background:#fff}.nails .mbar a.red{background:var(--rose);color:#fff}
+.nails .float{box-shadow:0 10px 26px rgba(201,75,109,.3)}
+.nails footer{background:var(--blush)}
+.nails main{padding-top:70px}
+.script{display:block;font-family:"Parisienne",cursive;font-size:clamp(1.5rem,3vw,2rem);color:var(--rose);line-height:1.3}
+.nails h1,.nails h2{font-family:var(--serif);font-weight:600;line-height:1.05;letter-spacing:0}
+.nails h1 em,.nails h2 em{font-style:italic;font-weight:500;color:var(--rose)}
+.nails h1{font-size:clamp(2.8rem,6vw,5.2rem);margin:6px 0 18px}
+.nails h2{font-size:clamp(2.3rem,5vw,3.8rem)}
+.nhero{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center;padding:clamp(34px,6vw,80px) var(--pad);background:radial-gradient(circle at 82% 30%,#ffd9e2,transparent 55%),radial-gradient(circle at 0 100%,#ffe9d8,transparent 45%)}
+.ntext p{max-width:46ch}
+.nbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.nbtns.mid{justify-content:center}
+.nbtn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 30px;border:1.5px solid var(--rose);border-radius:99px;color:var(--rose);font-weight:500;font-size:.88rem;cursor:pointer}
+.nbtn.fill{background:var(--rose);color:#fff}
+.nbtn:hover{background:var(--bone);border-color:var(--bone);color:#fff}
+/* photo frames shaped like an almond nail */
+.arches{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:14px;align-items:center}
+.arches img{width:100%;aspect-ratio:1/2.1;object-fit:cover;border-radius:50% 50% 46% 46%/34% 34% 14% 14%;border:6px solid #fff;box-shadow:0 22px 44px rgba(150,60,90,.18)}
+.arches img:nth-child(2){aspect-ratio:1/1.9}
+.arches img:nth-child(1){translate:0 26px}.arches img:nth-child(3){translate:0 -18px}
+.nsec{padding:clamp(56px,8vw,100px) var(--pad);text-align:center}
+.nsec.blush{background:var(--blush)}
+.swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:28px 0 8px}
+.swatches button{display:flex;align-items:center;gap:9px;min-height:44px;padding:6px 18px 6px 8px;border:1px solid var(--line);border-radius:99px;background:#fff;cursor:pointer;font-size:.84rem;font-weight:400}
+.swatches i{width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.swatches button[aria-pressed="true"]{background:var(--bone);border-color:var(--bone);color:#fff}
+.ncount{font-size:.8rem;margin-bottom:24px}
+.ngrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:28px 18px;max-width:1320px;margin:auto}
+.nail{background:none;border:0;cursor:pointer;text-align:center}
+.nail span{display:block;aspect-ratio:3/4;overflow:hidden;border-radius:120px 120px 22px 22px;background:var(--blush);box-shadow:0 14px 30px rgba(150,60,90,.12)}
+.nail img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.nail:hover img{transform:scale(1.05)}
+.nail b{display:block;margin-top:12px;font-family:var(--serif);font-size:1.18rem;font-weight:600;line-height:1.25}
+.nsteps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:36px auto 0}
+.nsteps li{background:#fff;border-radius:26px;padding:30px 24px}
+.nsteps b{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 12px;border-radius:50%;background:var(--rose);color:#fff;font-family:var(--serif);font-size:1.4rem}
+.nsteps h3{font-family:var(--serif);font-weight:600;font-size:1.5rem}
+#nvisit address{font-style:normal;margin-top:18px;color:var(--mute)}
+.also{margin-top:36px}.also a{text-decoration:underline;text-underline-offset:4px}
+dialog.nbox{width:min(560px,94vw);max-height:94svh;padding:16px;border-radius:26px;text-align:center;overflow:auto}
+dialog.nbox::backdrop{background:rgba(74,31,45,.75)}
+.nbox img{width:100%;max-height:62svh;object-fit:contain;border-radius:16px;background:var(--blush)}
+.nbox h3{font-family:var(--serif);font-weight:600;font-size:1.6rem;margin:10px 0 12px}
+.nbox .x{display:block;margin:0 0 8px auto;background:none;border:0;cursor:pointer;color:var(--mute)}
+.nbox .nav{position:static;display:flex;justify-content:space-between;margin-top:14px;background:none;border:0;padding:0;width:auto;transform:none;visibility:visible;flex-direction:row;overflow:visible;transition:none}
+.nbox .nav button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 18px;cursor:pointer}
+@media(max-width:900px){.nhero{grid-template-columns:1fr;text-align:center}.ntext p{margin:auto}.nbtns{justify-content:center}}
+@media(max-width:760px){.nails main{padding-top:70px}.ngrid{grid-template-columns:1fr 1fr;gap:20px 12px}.nail span{border-radius:90px 90px 16px 16px}.nail b{font-size:1rem}.nsteps{grid-template-columns:1fr}.arches{gap:8px}.arches img{border-width:4px}}

@@ -341,3 +341,8 @@ footer{border-top:1px solid var(--line);padding:56px var(--pad) 40px;background:
 /* phone header: larger studio name */
 @media(max-width:760px){.logo span{font-size:1.38rem;line-height:1.1;white-space:nowrap}.logo small{font-size:.74rem;margin-top:3px}}
 @media(max-width:359px){.logo span{font-size:1.18rem}}
+
+/* way into the nails page */
+.tools .nailbtn{border-color:#e98aa6;background:#e98aa6;color:#2a0d16}
+nav a[href="nails.html"]{color:#f3a7bd}
+.more{color:#f3a7bd;text-decoration:underline;text-underline-offset:4px}

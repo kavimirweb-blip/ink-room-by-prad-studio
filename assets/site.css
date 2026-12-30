@@ -357,3 +357,5 @@ nav a[href="nails.html"]{color:#f3a7bd}
 .contact a[href^="tel:"]{display:inline-flex;align-items:center;gap:10px}
 .round.wa,.float{background:#25d366;color:#fff}
 .tools a.round[href^="tel:"]{background:#1a73e8;color:#fff}
+/* v15: keep the soft fingertips out of the hero */
+@media(min-width:761px){.hero .bg{object-position:50% 0}}

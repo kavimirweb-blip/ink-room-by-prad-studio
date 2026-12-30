@@ -119,9 +119,13 @@ nw19|Stag and lettering|Neck|bg
 nw25|Beginning, with a flower|Forearm|fine
 nw26|Mountains and arrow|Forearm|bg
 nw27|Dragon and blossoms|Forearm|bg
+nw40|Devanagari script down the neck|Neck|lettering
+nw41|Lightning from neck to shoulder|Neck and shoulder|fine
+nw42|Om behind the ear|Neck|spiritual
+nw43|Desire in gothic letters|Upper arm|lettering
 `.trim().split("\n").map(r=>{const [n,title,place,tag]=r.split("|");return {n,title,place,tags:[tag]}});
 /* the studio asked for the strongest photos first; softer ones sit at the end */
-{const first="sp01 bg15 nw08 nw15 bg16 mi03 bg06 co01 mi09 sp05 bg09 le12 sp06 bg08 fl01 mi15 co06 bg02 sp11 bg24 mi17 le15 bg17 co03 sp07".split(" "), last="sp08 mi01 mi06 le10 le13 le02 le18".split(" ");
+{const first="sp01 bg15 nw41 nw40 nw43 nw42 nw08 nw15 bg16 mi03 bg06 co01 mi09 sp05 bg09 le12 sp06 bg08 fl01 mi15 co06 bg02 sp11 bg24 mi17 le15 bg17 co03 sp07".split(" "), last="sp08 mi01 mi06 le10 le13 le02 le18".split(" ");
  const rank=w=>first.includes(w.n)?first.indexOf(w.n):last.includes(w.n)?900:500;
  window.WORK.sort((a,b)=>rank(a)-rank(b));}
 window.STYLES = [

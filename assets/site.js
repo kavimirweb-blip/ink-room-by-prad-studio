@@ -91,7 +91,7 @@ document.addEventListener("click",e=>{const t=e.target.closest(".tile"); if(!t)r
 const stories=$("[data-stories]");
 if(stories) stories.innerHTML=[
  ["sp11","The end is the beginning","A Sanskrit line under a trishul"],
- ["po02","From a photograph","A portrait kept close"],
+ ["nw13","From a name to a crown","An old tattoo, covered"],
  ["bg06","One serpent each","A matching sun and moon pair"],
  ["bg16","Roses and time","A full forearm in black and grey"],
  ["sp01","Shiva and the moons","Fine shading along the forearm"],

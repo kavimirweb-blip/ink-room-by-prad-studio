@@ -84,11 +84,8 @@ mi15|Tree of time|Forearm|mini
 mi16|Scattered stars|Ankle|mini
 mi17|Me with my sister|Forearm|mini
 po01|Portrait with a line of verse|Forearm|portrait
-po02|Portrait from a photograph|Forearm|portrait
-po03|A smiling portrait|Forearm|portrait
 sp01|Shiva with moon phases|Forearm|spiritual
 sp02|Three names and a cross|Arm|spiritual
-sp03|Shiva in meditation|Forearm|spiritual
 sp04|अंतः अस्ति प्रारंभः with trishul|Forearm|spiritual
 sp05|Shiva with lotus|Forearm|spiritual
 sp06|Kali|Forearm|spiritual
@@ -124,7 +121,7 @@ nw26|Mountains and arrow|Forearm|bg
 nw27|Dragon and blossoms|Forearm|bg
 `.trim().split("\n").map(r=>{const [n,title,place,tag]=r.split("|");return {n,title,place,tags:[tag]}});
 /* the studio asked for the strongest photos first; softer ones sit at the end */
-{const first="bg15 nw27 nw16 sp01 nw08 nw15 bg16 mi03 bg06 po02 co01 mi09 sp05 bg09 le12 sp06 bg08 fl01 mi15 co06 bg02 sp11 po03 bg24 mi17 le15 bg17 co03 sp07".split(" "), last="sp08 mi01 mi06 le10 le13 le02 le18".split(" ");
+{const first="sp01 bg15 nw08 nw15 bg16 mi03 bg06 co01 mi09 sp05 bg09 le12 sp06 bg08 fl01 mi15 co06 bg02 sp11 bg24 mi17 le15 bg17 co03 sp07".split(" "), last="sp08 mi01 mi06 le10 le13 le02 le18".split(" ");
  const rank=w=>first.includes(w.n)?first.indexOf(w.n):last.includes(w.n)?900:500;
  window.WORK.sort((a,b)=>rank(a)-rank(b));}
 window.STYLES = [
@@ -134,7 +131,7 @@ window.STYLES = [
   ["spiritual","Spiritual","Shiva, Hanuman, Kali, ॐ and mantras.","sp06"],
   ["bg","Black & grey","Shading with depth and contrast.","bg16"],
   ["colour","Colour","Flowers, ribbons and red ink scripts.","co01"],
-  ["portrait","Portrait","Faces you want to keep close.","po03"]
+  ["portrait","Portrait","Faces you want to keep close.","po01"]
 ];
 window.VIDEOS = {
   rv01:"Stars at the ankle", rv02:"Panda and lavender", rv03:"The tribal sun", rv04:"ॐ on the arm",

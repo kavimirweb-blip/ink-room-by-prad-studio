@@ -12,14 +12,14 @@ const ICON={
  wa:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.300-2.900c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.900-.9 2.100s.9 2.400 1 2.600c.1.2 1.800 2.800 4.400 3.900 1.600.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.2z"/></svg>',
  tel:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.3.2 2.500.6 3.600.1.300 0 .700-.2 1z"/></svg>'
 };
-const links=[["index.html","Home"],["work.html","Tattoo work"],["nails.html","Nails"],["studio.html","The studio"],["index.html#reels","Videos"],["index.html#services","Services"],["index.html#visit","Locate us"],["index.html#faq","FAQs"],["studio.html#aftercare","Aftercare"]];
+const links=[["index.html","Home"],["work.html","Tattoo work"],page==="nails"?["index.html","Tattoo"]:["nails.html","Nails"],["studio.html","The studio"],["index.html#reels","Videos"],["index.html#services","Services"],["index.html#visit","Locate us"],["index.html#faq","FAQs"],["studio.html#aftercare","Aftercare"]];
 const head=document.createElement("header");
 head.innerHTML=`<a class="logo" href="index.html"><img src="assets/mark.png" alt="" width="64" height="44"><span>Ink Room<small>by Prad</small></span></a>
-<div class="tools"><a class="btn locate nailbtn" href="nails.html">Nails</a><a class="btn locate" href="index.html#visit">Locate Us</a>
+<div class="tools"><a class="btn locate nailbtn" href="${page==="nails"?"index.html":"nails.html"}">${page==="nails"?"Tattoo":"Nails"}</a><a class="btn locate" href="index.html#visit">Locate Us</a>
 <a class="round wa" href="${hello}" target="_blank" rel="noopener" aria-label="WhatsApp the studio">${ICON.wa}</a>
 <a class="round" href="tel:+${S.whatsapp}" aria-label="Call the studio">${ICON.tel}</a>
 <button class="round burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i></button></div>
-<nav id="menu">${links.map(([h,t])=>`<a href="${h}"${h===page+".html"?' aria-current="page"':""}>${t}</a>`).join("")}<a class="btn red" href="book.html">Book an appointment</a></nav>`;
+<nav id="menu">${links.filter((l,i)=>!(page==="nails"&&i<2)).map(([h,t])=>`<a href="${h}"${h===page+".html"?' aria-current="page"':""}>${t}</a>`).join("")}<a class="btn red" href="book.html">Book an appointment</a></nav>`;
 document.body.prepend(head);
 const burger=$(".burger",head);
 const menu=on=>{head.classList.toggle("open",on);burger.setAttribute("aria-expanded",on)};

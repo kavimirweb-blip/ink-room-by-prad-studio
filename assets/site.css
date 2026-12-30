@@ -346,3 +346,14 @@ footer{border-top:1px solid var(--line);padding:56px var(--pad) 40px;background:
 .tools .nailbtn{border-color:#e98aa6;background:#e98aa6;color:#2a0d16}
 nav a[href="nails.html"]{color:#f3a7bd}
 .more{color:#f3a7bd;text-decoration:underline;text-underline-offset:4px}
+
+/* v14: full-colour icons */
+.social a{border:0}
+.social a.ig{background:radial-gradient(circle at 30% 107%,#fdf497 0 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%);color:#fff}
+.social a.yt{background:#ff0000;color:#fff}
+.social a.em{background:#1a73e8;color:#fff}
+.social a.wa{background:#25d366;color:#fff}
+.contact a[href^="tel:"] svg.ic{width:30px;height:30px;padding:7px;border-radius:50%;background:#1a73e8;color:#fff}
+.contact a[href^="tel:"]{display:inline-flex;align-items:center;gap:10px}
+.round.wa,.float{background:#25d366;color:#fff}
+.tools a.round[href^="tel:"]{background:#1a73e8;color:#fff}

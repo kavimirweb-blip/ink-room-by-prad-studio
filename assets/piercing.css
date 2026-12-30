@@ -29,3 +29,13 @@ body[data-page="piercing"] main{max-width:1120px;margin:0 auto;padding:84px 20px
  .pmap{grid-template-columns:1fr}
  .psteps{grid-template-columns:1fr 1fr}
 }
+.pduo{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
+.pcard{border:1px solid var(--line);border-radius:6px;padding:12px 12px 18px}
+.shot{position:relative;margin:0 0 12px}
+.shot img{display:block;width:100%;height:auto;border-radius:4px}
+.shot figcaption{font-size:.75rem;opacity:.55;margin-top:8px}
+.ring{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 5px rgba(201,53,59,.55);pointer-events:none}
+.pcard h3{margin:0 0 2px}
+.pcard p{opacity:.7;margin:0 0 8px}
+.pcard a{color:#25d366;font-weight:500}
+@media(max-width:760px){.pduo{grid-template-columns:1fr}}

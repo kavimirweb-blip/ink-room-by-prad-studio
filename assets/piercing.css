@@ -9,16 +9,18 @@ body[data-page="piercing"] main{max-width:1120px;margin:0 auto;padding:84px 20px
 .ear{position:relative;margin:0}
 .ear img{display:block;width:100%;height:auto;border-radius:6px}
 .ear figcaption{font-size:.75rem;opacity:.55;margin-top:8px}
-.dot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;background:none;cursor:pointer;border-radius:50%}
-.dot::after{content:"";position:absolute;inset:13px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.35)}
-.dot.on::after{background:#c9353b;box-shadow:0 0 0 3px #fff,0 0 0 10px rgba(201,53,59,.45)}
-.spots{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.spots li{border:1px solid var(--line);border-radius:6px;padding:16px 18px;transition:border-color .2s,background .2s}
-.spots li[data-spot]{cursor:pointer}
-.spots li.on{border-color:#c9353b;background:rgba(201,53,59,.1)}
-.spots h3{margin:0 0 2px}
-.spots p{opacity:.7;margin:0 0 8px}
-.spots a{color:#25d366;font-weight:500}
+.dot{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;padding:0;border:1.5px solid #fff;border-radius:50%;background:rgba(10,10,10,.72);color:#fff;font:600 11px/1 Poppins,sans-serif;cursor:pointer}
+.dot::after{content:"";position:absolute;inset:-4px}
+.dot.on{background:#c9353b;box-shadow:0 0 0 6px rgba(201,53,59,.45);z-index:1}
+.pinfo{border:1px solid #c9353b;background:rgba(201,53,59,.1);border-radius:6px;padding:16px 18px;margin-bottom:14px;min-height:148px}
+.pinfo h3{margin:0 0 4px}
+.pinfo p{opacity:.75;margin:0 0 10px}
+.pinfo a{color:#25d366;font-weight:500}
+.spots{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.spots button{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:none;color:inherit;font:inherit;font-size:.9rem;line-height:1.25;text-align:left;cursor:pointer}
+.spots b{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.1);font-size:.72rem}
+.spots button.on{border-color:#c9353b;background:rgba(201,53,59,.14)}
+.spots button.on b{background:#c9353b;color:#fff}
 .psteps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:24px}
 .psteps b{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;margin-bottom:12px}
 .psteps p{opacity:.7}
@@ -39,3 +41,4 @@ body[data-page="piercing"] main{max-width:1120px;margin:0 auto;padding:84px 20px
 .pcard p{opacity:.7;margin:0 0 8px}
 .pcard a{color:#25d366;font-weight:500}
 @media(max-width:760px){.pduo{grid-template-columns:1fr}}
+.dot.on::before{content:attr(data-name);position:absolute;bottom:calc(100% + 9px);left:50%;transform:translateX(-50%);white-space:nowrap;padding:5px 10px;border-radius:4px;background:#fff;color:#111;font:600 12px/1.2 Poppins,sans-serif}

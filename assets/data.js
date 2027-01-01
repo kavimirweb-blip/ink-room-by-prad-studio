@@ -4,8 +4,8 @@ window.STUDIO = {
   whatsapp: "919211894060",
   phoneShown: "92118 94060",
   since: 2016,
-  hours: "Mon to Sun, 11:00 AM to 9:30 PM",
-  rating: "4.8", reviews: 176,            /* Google listing, checked 29 Dec 2026 */
+  hours: "Mon to Sun, 10:30 AM to 9:30 PM",
+  rating: "4.8", reviews: 177,            /* Google listing, checked 2 Jan 2027 */
   email: "inkroombyprad@gmail.com",
   instagram: "inkroom_byprad",
   youtube: "https://www.youtube.com/@mickeyinktattoo96",   /* link from their Instagram bio */

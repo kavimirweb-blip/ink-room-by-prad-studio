@@ -21,6 +21,7 @@ head.innerHTML=`<a class="logo" href="index.html"><img src="assets/mark.png" alt
 <button class="round burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i></button></div>
 <nav id="menu">${links.filter((l,i)=>!((page==="nails"||page==="piercing")&&i<2)).map(([h,t])=>`<a href="${h}"${h===page+".html"?' aria-current="page"':""}>${t}</a>`).join("")}<a class="btn red" href="book.html">Book an appointment</a></nav>`;
 document.body.prepend(head);
+const mainEl=$("main"); if(mainEl){mainEl.id=mainEl.id||"content";document.body.insertAdjacentHTML("afterbegin",`<a class="skip" href="#${mainEl.id}">Skip to content</a>`)}
 const burger=$(".burger",head);
 const menu=on=>{head.classList.toggle("open",on);burger.setAttribute("aria-expanded",on)};
 burger.onclick=()=>menu(!head.classList.contains("open"));
@@ -34,9 +35,9 @@ foot.innerHTML=`<div class="foot">
 <p>Ink Room by PRAD is a tattoo, piercing and nail art studio in Sarojini Nagar, New Delhi.</p>
 <div class="contact"><a href="tel:+${S.whatsapp}">${ICON.tel}${S.phoneShown}</a></div><div class="social"><a class="wa" href="${hello}" target="_blank" rel="noopener" aria-label="WhatsApp">${ICON.wa}</a><a class="ig" href="https://instagram.com/${S.instagram}" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.3 5.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a><a class="yt" href="${S.youtube}" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4a2.500 2.500 0 0 0-1.800 1.800C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.2 3-5.200 3z"/></svg></a><a class="em" href="mailto:${S.email}" aria-label="Email"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm8 9L4 8v10h16V8l-8 5zm0-2 8-5H4l8 5z"/></svg></a></div><p>${S.hours}</p>
 <p>${S.locations.map(l=>l.lines.join(", ")).join("<br>")}</p></div>
-<div><h4>Tattoo Styles</h4><ul>${styleLinks}</ul></div>
-<div><h4>Services</h4><ul><li><a href="book.html">Custom tattoos</a></li><li><a href="book.html">Cover-ups</a></li><li><a href="book.html">Home service</a></li><li><a href="piercing.html">Piercing</a></li><li><a href="nails.html">Nail art</a></li><li><a href="${hello}" target="_blank" rel="noopener">Temporary tattoos</a></li></ul></div>
-<div><h4>Important Links</h4><ul><li><a href="work.html">Portfolio</a></li><li><a href="studio.html">The studio</a></li><li><a href="studio.html#aftercare">Tattoo aftercare</a></li><li><a href="index.html#faq">FAQs</a></li><li><a href="book.html">Book an appointment</a></li></ul></div>
+<div><h2 class="fh">Tattoo Styles</h2><ul>${styleLinks}</ul></div>
+<div><h2 class="fh">Services</h2><ul><li><a href="book.html">Custom tattoos</a></li><li><a href="book.html">Cover-ups</a></li><li><a href="book.html">Home service</a></li><li><a href="piercing.html">Piercing</a></li><li><a href="nails.html">Nail art</a></li><li><a href="${hello}" target="_blank" rel="noopener">Temporary tattoos</a></li></ul></div>
+<div><h2 class="fh">Important Links</h2><ul><li><a href="work.html">Portfolio</a></li><li><a href="studio.html">The studio</a></li><li><a href="studio.html#aftercare">Tattoo aftercare</a></li><li><a href="index.html#faq">FAQs</a></li><li><a href="book.html">Book an appointment</a></li></ul></div>
 </div><div class="copy">© ${new Date().getFullYear()} Ink Room by PRAD</div>`;
 document.body.append(foot);
 if(page!=="book") document.body.insertAdjacentHTML("beforeend",`<div class="mbar"><a class="btn" href="tel:+${S.whatsapp}">Call</a><a class="btn red" href="book.html">Book appointment</a></div>

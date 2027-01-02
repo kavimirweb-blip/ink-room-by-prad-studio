@@ -1,12 +1,12 @@
 /* Nails page: the light, girly side of the studio */
-body.nails{--ink:#fff8f6;--panel:#fff1f2;--card:#ffffff;--bone:#4a1f2d;--mute:#85616b;--line:rgba(74,31,45,.14);--rose:#c94b6d;--blush:#fbe3e8;--serif:"Cormorant Garamond",Georgia,serif;color-scheme:light}
+body.nails{--ink:#fff8f6;--panel:#fff1f2;--card:#ffffff;--bone:#4a1f2d;--mute:#7a5660;--line:rgba(74,31,45,.14);--rose:#b83b5e;--blush:#fbe3e8;--serif:"Cormorant Garamond",Georgia,serif;color-scheme:light}
 .nails header{background:rgba(255,248,246,.97)}
 .nails .logo img{filter:brightness(0) saturate(100%);opacity:.86}
 .nails .burger i,.nails .burger i:before,.nails .burger i:after{background:var(--bone)}
 .nails nav a[aria-current],.nails :focus-visible{color:var(--rose)}
 .nails .btn.red,.nails nav a.btn{background:var(--rose);border-color:var(--rose);color:#fff}
 .nails .mbar a{background:#fff}.nails .mbar a.red{background:var(--rose);color:#fff}
-.nails .float{box-shadow:0 10px 26px rgba(201,75,109,.3)}
+.nails .float{box-shadow:0 10px 26px rgba(184,59,94,.3)}
 .nails footer{background:var(--blush)}
 .nails main{padding-top:70px}
 .script{display:block;font-family:"Parisienne",cursive;font-size:clamp(1.5rem,3vw,2rem);color:var(--rose);line-height:1.3}
